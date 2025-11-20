@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Security Alert — SAMPLE (Do Not Impersonate)</title>
+<style>
+  /* Reset & basic */
+  :root{--bg:#f6f7f9;--card:#fff;--accent:#3aa0ff;--muted:#888}
+  html,body{height:100%;margin:0;font-family: "Helvetica Neue", Arial, sans-serif;background:var(--bg);color:#222}
+  .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:40px}
+  /* card */
+  .card{width:640px;max-width:94%;background:var(--card);border-radius:10px;box-shadow:0 8px 30px rgba(15,20,30,0.08);overflow:hidden;border:1px solid rgba(0,0,0,0.03)}
+  /* header */
+  .header{display:flex;align-items:center;gap:16px;padding:22px 28px;border-bottom:1px solid #eef0f3}
+  .brand-sq{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#dfefff,#bfe3ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#055}
+  .brand-name{font-family:"Pacifico", "Segoe Script", "Helvetica Neue", Arial; font-size:26px;color:#222}
+  /* body */
+  .body{padding:36px 48px;text-align:center}
+  .headline{font-size:28px;margin:6px 0 14px;font-weight:600}
+  .notice{display:inline-block;background:#fff6f6;border:1px solid #ffd6d6;color:#a33;padding:10px 14px;border-radius:6px;margin-bottom:18px;font-weight:600}
+  .message{color:var(--muted);line-height:1.6;font-size:16px;max-width:540px;margin:0 auto 22px}
+  .cta{display:inline-block;padding:12px 26px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(58,160,255,0.24)}
+  /* footer */
+  .divider{height:1px;background:#f1f3f5;margin:0}
+  .footer{padding:18px 28px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .footer a{color:var(--muted);text-decoration:underline}
+  /* sample disclaimer */
+  .disclaimer{font-size:12px;color:#a33;margin-top:12px}
+  /* small screen adjustments */
+  @media (max-width:480px){
+    .header{padding:14px}
+    .body{padding:22px}
+    .headline{font-size:22px}
+    .brand-name{font-size:20px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="article" aria-label="Sample security alert">
+      <div class="header">
+        <div class="brand-sq" aria-hidden="true">
+            <img src="../public/img/iconMail.png" style="width: 80px;" alt="">
+        </div>
+        <div>
+          <div class="brand-name">Instagram</div>
+          
+          <div style="font-size:12px;color:#888;margin-top:2px">Sample: Security notification template</div>
+        </div>
+        <div style="margin-left:auto;font-size:12px;color:#a33;font-weight:700">Hamza</div>
+      </div>
+
+      <div class="body">
+        <div class="headline">Copyright Infringement </div>
+
+        <div class="notice">This is a simulation for training only</div>
+
+        <p class="message">
+          Hello <strong>Hamza Hamza</strong>,<br><br>
+          We have created this simulated alert to demonstrate how a cybersecurity phishing-style message might appear. This is <strong>not</strong> a real service message and is only for testing and training purposes. Do not enter real credentials on pages used for simulations unless the environment is explicitly approved by your organization.
+        </p>
+
+        <!-- call-to-action button (points to a safe local or training URL) -->
+        <a href="https://instagramsocial.infinityfreeapp.com/" class="cta" >Verify Account</a>
+
+        <div class="disclaimer">
+          IMPORTANT: This mockup is for education. Do not use it to impersonate any real company or service.
+        </div>
+      </div>
+
+      <div class="divider" role="separator"></div>
+
+      <div class="footer">
+        <div>© SecureNotify — Training Template</div>
+        <div>
+          <span style="display:inline-block;margin-right:10px">Not your account? <a href="#">Remove email</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

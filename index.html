@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Login Clone</title>
+  <link rel="icon" href="./public/img/icon.png" type="image/png">
+  <link rel="stylesheet" href="./public/style/style.css" />
+
+  
+</head>
+<body>
+  <div class="container">
+    <!-- Left image section -->
+    <div class="image-section">
+      <img src="./public/img/img.png" alt="Instagram preview" />
+    </div>
+
+    <!-- Right login section -->
+    <div class="login-section">
+      <div class="login-box">
+        <!-- <h1 class="logo">Instagram</h1> -->
+
+        <img src="./public/img/Instagram-Logo-2016-present.png" alt="Instagram logo" style="width: 200px;filter: brightness(0) invert(1);" />
+        <form action="./model/login.php" method="POST">
+          <input type="text"  name="username" placeholder="Phone number, username or email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button type="submit">Log in</button>
+        </form>
+        <div class="divider"><span>OR</span></div>
+        <a href="#" class="facebook-login">Log in with Facebook</a>
+        <a href="#" class="forgot">Forgotten your password?</a>
+      </div>
+
+      <div class="signup-box">
+        <p>Don't have an account? <a href="#">Sign up</a></p>
+      </div>
+
+      <footer>
+        <p>© 2025 Instagram from Meta</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
